@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background: #fff6ee;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+/* Navigation bar*/
+.site-header{
+    background: #861d31;
+    border-bottom: 5px solid #e2b97c;
+}
+
+.nav{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    color: #fff6ee;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-weight: 700;
+    font-size: 1.65rem;
+}
+
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-link{
+    color: #fff6ee;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav-pill{
+    background: #fff6ee;
+    color: #861d31;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 13px 22px;
+    border-radius: 50px;
+}
+
+
+.list-page {
+    max-width: 770px;
+    margin: 0 auto;
+    padding: 28px 24px;
+}
+
+.back-link {
+    display: inline-block;
+    background: #f5dfe2;
+    color: #861d31;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 50px;
+    margin-bottom: 16px;
+}
+
+.list-card {
+    background: #ffffff;
+    border: 1px solid #ecd0d4;
+    border-radius: 28px;
+    overflow: hidden;
+}
+
+.list-header {
+    background: #164532;
+    border-bottom: 5px solid #e2b97c;
+    color: #fff6ee;
+    padding: 36px 40px;
+}
+
+.list-header h1 {
+    font-family: Georgia, serif;
+    font-weight: 400;
+    font-size: 3rem;
+    line-height: 1.1;
+}
+
+.list-count {
+    margin-top: 8px;
+}
+
+/* List of wishes */
+.wish-list {
+    list-style: none;
+    padding: 16px 40px;
+}
+
+.wish-list li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid #ecd0d4;
+}
+
+.wish-list li:last-child {
+    border-bottom: none;
+}
+
+.wish-list li::before {
+    content: "❄️";
+    color: #861d31;
+}
+
+/*Footer*/
+.site-footer {
+    background: #164532;
+    color: #fff6ee;
+    text-align: center;
+    padding: 28px 24px;
+    margin-top: 56px;
+    font-size: 0.95rem;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+}
