@@ -100,6 +100,8 @@ body {
 .wish-list {
     list-style: none;
     padding: 16px 40px;
+    font-family: courier, monospace;
+    font-weight: 600;
 }
 
 .wish-list li {
