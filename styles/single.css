@@ -142,3 +142,14 @@ main {
     flex: 1;
     width: 100%;
 }
+
+/*link color */
+.wish-list a {
+    color: #164532;
+    text-decoration: none;
+}
+
+.wish-list a:hover {
+    color: #861d31;
+    text-decoration: underline;
+}
