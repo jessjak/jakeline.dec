@@ -146,7 +146,8 @@ main {
 /*link color */
 .wish-list a {
     color: #164532;
-    text-decoration: none;
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 .wish-list a:hover {
